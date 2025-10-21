@@ -1,0 +1,23 @@
+Foundations of Cybersecurity
+Cybersecurity: The practice of ensuring confidentiality, integrity, and availability of information by protecting networks, devices, people and data from unauthorized access or criminal exploitation.(Ensuring
+confidentiality by protecting from threat actors. Threat actors: Any person or group who presents a security risk)
+Types of Threats: 1) External threat ( Threat from Someone outside of the organization trying to gain unauthorized access)
+                  2) Internal threat ( Threat from current and former employees, external vendors and trusted partners. Often accidental like an employee clicking on compromised links and emails and other times 
+                                       intentionally abusing and accessing unauthorized data for personal use)
+Benefits: 1) Protects against external and internal threats 
+          2) Meets regulatory compliance ( Ensures the company/organization meets the security standard and avoid fines and audits )
+          3) Maintains and inproves bussiness productivity
+          4) Reduces expenses ( Recovering from data loss , operational frailure and potentially avoiding fines)
+          5) Maintaining brand trust ( Security breach may lead to loss of customer trust, damage the brand and hurt bussiness in the long term)
+Core skills for cybersecurity professional:
+1) Technical skills                                                                                      2) Transferable skills
+  ( Skills that require knowledge of specific tools, procedures,  and policies )                           ( Skills from other areas that can apply to different careers)
+- Programming Languages                                                                                   - Communication ( Describe certain risks and vulnerabilities to people who may not have a technical background,
+- Security information and event management(SIEM) tools                                                                     Interpreting policies and procedures to other employees, Report findings to supervisors etc)
+-                                                                                                         - Collaboration ( Work in team with engineers, digital forensics and program managers)
+-                                                                                                         - Analysis 
+                                                                                                          - Problem Solving 
+
+
+Personally Identifiable Information (PII): Any information used to infer an individuals identity.
+Sensitive Personally Identifiable Information (SPII): A specific type of PII that falls under stricter handling guidelines.
